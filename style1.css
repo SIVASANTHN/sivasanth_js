@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #eee;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1 {
+    margin: 10px;
+}
+h2 {
+    margin: 5px;
+}
+.parent {
+    width: 700px;
+    height: 500px;
+    background: #fff;
+    border: 2px solid black;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+}
+.player {
+    width: 40px;
+    height: 40px;
+    background: blue;
+    position: absolute;
+    left: 10px;
+    top: 225px;
+}
+.arrow {
+    width: 80px;
+    height: 15px;
+    background: red;
+    position: absolute;
+    right: 0;
+}
+#gm {
+    display: none;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    color: black;
+    padding: 20px;
+    border: 2px solid black;
+}
